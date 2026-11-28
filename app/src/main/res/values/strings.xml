@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoScroll</string>
+    <string name="accessibility_service_label">NoScroll — blocco video social</string>
+    <string name="accessibility_service_description">NoScroll usa il servizio Accessibilità per leggere solo la struttura delle schermate dei social supportati, riconoscere i video brevi e premere Indietro. Non legge il contenuto dei video, non registra testo e non ha accesso a Internet.</string>
+    <string name="module_description">Blocco video social con Accessibilità. Tutto locale, nessun dato inviato.</string>
+</resources>

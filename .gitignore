@@ -1,0 +1,23 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing (keep local)
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Generated distribution
+dist/
+.tmp/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
