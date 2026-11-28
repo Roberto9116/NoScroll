@@ -66,6 +66,10 @@ Senza questo permesso l’app funziona comunque; dopo un aggiornamento l’Acces
 
 Impostazioni → **Aggiornamenti** → **Verifica**: legge l’ultima release pubblica di `Roberto9116/NoScroll` e, se la versione è più recente, mostra **Aggiorna**. Il pulsante scarica l’APK e apre l’installer di Android. Al primo uso Android chiede di consentire a NoScroll l’installazione di app; dopo il consenso, tocca di nuovo **Aggiorna**.
 
+Ultima release: <https://github.com/Roberto9116/NoScroll/releases/latest>.
+
+Se Google Play Protect blocca l’installazione, verifica che l’APK provenga da questa release. Per le app installate fuori dal Play Store la scansione può generare falsi positivi: disattiva temporaneamente la scansione di Play Protect, installa l’aggiornamento e riattivala subito dopo.
+
 Per pubblicare un aggiornamento:
 
 1. Il repository GitHub deve essere **pubblico**.
